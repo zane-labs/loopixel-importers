@@ -1,0 +1,22 @@
+{
+  "name": "loopixel-aseprite-importer",
+  "displayName": "Loopixel Sheet Importer & Halo Cleaner",
+  "version": "1.0.0",
+  "author": {
+    "name": "Zane (Loopixel)",
+    "url": "https://loopixel.com"
+  },
+  "publisher": "loopixel",
+  "license": "MIT",
+  "categories": [
+    "Scripts",
+    "Import"
+  ],
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./plugin.lua"
+      }
+    ]
+  }
+}
